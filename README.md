@@ -26,8 +26,9 @@ If you prefer to navigate the project here on GitHub, please locate **`AI_colab_
 * **Better Viewing:** We suggest using **github.dev** (press the `.` key on your keyboard or look for the "Open in Web Editor" option) for a better layout. Alternatively, you can find the Colab link at the very top of the `.ipynb` file.
 
 ### 3. File Descriptions
-* **`SPair-71k`**: This folder contains the dataset.
-* **`result_final`**: This folder contains the final output results.
+Due to the size limitation of the files imposed by GitHub's upload space, we sincerely recommend downloading them via the link.
+* **`SPair-71k`**: This folder contains the dataset. Download link: https://drive.google.com/file/d/1nzw_NQ-tMIrf9X1CGViXbNcIYwJOgQvL/view?usp=sharing
+* **`result_final`**: This folder contains the final output results. Download link: https://drive.google.com/file/d/1ukEvPf2uFyULVoV0V73fOSWDgPP0ABMu/view?usp=sharing
 * *Specific details regarding these files are documented inside the main `.ipynb` file.*
 
 ---
