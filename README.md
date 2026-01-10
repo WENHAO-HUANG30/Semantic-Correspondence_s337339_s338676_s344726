@@ -16,7 +16,7 @@
 ### 1. Primary Platform: Google Colab (Highly Recommended)
 This project was developed entirely within Google Colab. **We succinctly recommend viewing the project via the link below.** The notebook includes comprehensive instructions for reading the code, including file explanations, execution order, and environment configurations.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1L-nYGQI5rifspCfG3iYHyoxwLfznVKtV?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1aKpfzKhaRAPELBJCBGJ4lR6BHDDZTW-I?usp=sharing)
 
 *(Click the badge above to open the notebook directly)*
 
